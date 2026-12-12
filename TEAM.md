@@ -11,7 +11,7 @@
 |---:|---|---|---|---|
 | 1 | Bùi Gia Huy | 2A202603525 | Nhóm trưởng · Điều phối + Đo lường & quyết định | Phần Phạm vi của dashboard; mốc quyết định Tiếp tục/Sửa/Dừng; toàn bộ `report/decision-memo.md`; `TEAM.md`, link README và nộp bài |
 | 2 | Đinh Trần Nguyên | 2A202603517 | Bằng chứng & QA | Quét năm vùng; Khối A (nguyên nhân A1/A2, bằng chứng, framework); các trường đo của Khối B (công thức, baseline/kế hoạch đo, target, dữ liệu, owner, hành động); rà số liệu và bảo mật |
-| 3 | Bùi Đức Tuấn | 2A202603902 | Workflow | Bảng workflow W1–W4; AS-IS/TO-BE; phân công người–AI; kiểm soát, bàn giao, đường lui; lộ trình 30–60–90; nối A# → M# |
+| 3 | Bùi Đức Tuấn | 2A202603902 | Workflow | Bảng workflow W1–W3; AS-IS/TO-BE; phân công người–AI; kiểm soát, bàn giao, đường lui; lộ trình 30–60–90; nối A# → M# |
 
 Chi tiết lịch theo phút: [PHAN-CONG.md](PHAN-CONG.md).
 
@@ -33,6 +33,6 @@ Mỗi người tự cập nhật mục của mình sau khi làm: ghi việc th�
 
 ### BuiDucTuan-2A202603902
 
-- **Công việc đã làm:** [điền sau khi làm]
-- **Minh chứng:** [tệp, mục trong dashboard/memo hoặc commit]
-- **Điều đã học:** [điền sau khi làm]
+- **Công việc đã làm:** Viết bảng workflow `W1`–`W3`. Dựng AS-IS/TO-BE cho `W2`: phân công người–AI, giờ bàn giao, đường lui và ba ca đi qua luồng mới. Viết bảng kiểm soát ở ba thời điểm, cột can thiệp cho `A1`, `A2` và nối sang `M1`, `M2`. Lập lộ trình 30–60–90 ngày. Đề xuất cho mỗi mốc bàn giao có độ trễ 30 phút.
+- **Minh chứng:** `report/dashboard-v2.md` mục 1.1, mục 3 (hai cột can thiệp và chỉ số liên kết), mục 4 và mục 6; commit `273e0cc`.
+- **Điều đã học:** Ghi "có người kiểm" là chưa đủ nếu chỉ chạy một lượt. Phải có thêm tên người nhận, giờ gửi, hạn trả lời và cách xử lý khi trễ thì luồng mới chạy được. Vì vậy tôi thêm độ trễ 30 phút: mốc quá cứng thì nhóm khó theo, chưa kể còn gặp vấn đề kỹ thuật mà người làm không kiểm soát được.
