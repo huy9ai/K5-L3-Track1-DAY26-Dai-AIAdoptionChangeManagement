@@ -1,16 +1,14 @@
 # Memo quyết định · Nhóm Dai · *Owner: Huy*
 
-> Bản nháp của Huy, viết trước khi Khối A và TO-BE chốt. Các chỗ `[chờ ...]` phải đồng bộ với [dashboard](dashboard-v2.md) ở phút 100–120; xóa các dòng `>` trước khi nộp.
-
 **Gửi:** nhóm Dai (3 học viên K5 · Track 1) · **Ngày:** 12/12/2026 · **Phạm vi:** cách nhóm dùng Claude để soạn nháp sản phẩm lab (W2)
 
 **Quyết định: SỬA.** Đây là **đề xuất có điều kiện**, chưa phải kết luận từ dữ liệu sau can thiệp. Luồng mới chưa chạy, baseline `M1` = 81,0% đang dưới ngưỡng 90%, còn `M2` chưa đo. Nhóm giữ cách dùng Claude, nhưng đổi cách kiểm đầu ra theo luồng TO-BE, rồi đo lại ở mốc 30 ngày.
 
 ## 1. Triệu chứng và nguyên nhân
 
-Nhóm đã dùng Claude ở gần như mọi bước làm lab: 21/21 mục việc trong 4 lab cá nhân Day21–24 của Huy, và 17 mục ở lab nhóm Day19. Như vậy vấn đề không nằm ở mức độ sử dụng. Vấn đề nằm ở **W2 · Soạn nháp sản phẩm từ dữ liệu nguồn**: người dùng phải tự kiểm lại bằng tay từng số và từng nhận định Claude đưa ra, và lỗi chỉ lộ ra khi có người tình cờ tự tính lại. Nguyên nhân gốc đang xử lý: `[chờ Nguyên chốt A1, A2 ở Khối A]`. Giả thuyết Huy đưa vào chẩn đoán:
-- `A1` · vùng Tin cậy: nhóm không có bước kiểm đầu ra AI chung và không chỉ định ai kiểm phần nào, nên chất lượng phụ thuộc vào việc từng người có tự tính lại hay không.
-- `A2` · vùng Đo lường: log AI chỉ ghi "AI làm gì, người làm gì", không ghi lỗi và thời gian kiểm, nên không biết bao nhiêu lỗi đã lọt vào bản nộp.
+Nhóm đã dùng Claude ở gần như mọi bước làm lab: 21/21 mục việc trong 4 lab cá nhân Day21–24 của Huy, và 17 mục ở lab nhóm Day19. Như vậy vấn đề không nằm ở mức độ sử dụng. Vấn đề nằm ở **W2 · Soạn nháp sản phẩm từ dữ liệu nguồn**: người dùng phải tự kiểm lại bằng tay từng số và từng nhận định Claude đưa ra, và lỗi chỉ lộ ra khi có người tình cờ tự tính lại. Hai nguyên nhân gốc đã chốt ở Khối A:
+- `A1` · vùng Tin cậy (`W2 → W3`): thiếu lớp kiểm soát và quy trình bàn giao bắt buộc (đầu ra Claude không bị buộc kèm tệp/dòng nguồn trước khi chuyển sang `W3`, và chưa phân công người thứ hai kiểm chéo theo tiêu chí cố định), nên chất lượng phụ thuộc vào việc người soạn có tự rà lại hay không.
+- `A2` · vùng Đo lường (`W2, W3`): hệ thống log (`0/5` lab gần nhất) chỉ đo mức độ sử dụng ("AI làm gì, người làm gì") thay vì chất lượng đầu ra và hiệu quả chặn lỗi, không có trường ghi lỗi phát hiện, nguồn đối chiếu, người kiểm chéo và thời gian kiểm, nên không biết bao nhiêu lỗi đã lọt vào bản nộp (`M2` = `Chưa đo`).
 
 ## 2. Bằng chứng và framework
 
@@ -18,11 +16,13 @@ Bằng chứng đi trước. Ở Day21–24 có **4/21** mục việc chứa l�
 - Day21: đáp án sai ở ca `A18`, CSV dư dấu phẩy ở `A15`.
 - Day23: ghi nhầm "Có" cho bộ đề, đặt ngưỡng 300.000 đ khiến biên quá thấp, bỏ sót tiền làm lại.
 
-**Cả 4 lỗi đều do người tự tính lại hoặc đọc lại nguồn mà phát hiện**; không script kiểm có sẵn nào của đề bắt được lỗi nào trong số đó. Ở Day19, có 5/17 mục bản đầu bị bác hoặc phải làm lại, và 1 mục AI tự thêm một câu suy luận mà người được phỏng vấn không nói. Các số này do Huy tự đếm trên log của chính nhóm, chưa có người đếm lại và chưa đo thời gian kiểm. Framework: `[chờ Nguyên: tên framework và nó đã làm thay đổi thiết kế ở điểm nào]`.
+**Cả 4 lỗi đều do người tự tính lại hoặc đọc lại nguồn mà phát hiện**; không script kiểm có sẵn nào của đề bắt được lỗi nào trong số đó. Ở Day19, có 5/17 mục bản đầu bị bác hoặc phải làm lại, và 1 mục AI tự thêm một câu suy luận mà người được phỏng vấn không nói. Các số này do Huy tự đếm trên log của chính nhóm, chưa có người đếm lại và chưa đo thời gian kiểm. **Framework và tác động thiết kế:** (1) **Chuỗi kiểm soát tin cậy** (trước – trong – sau) cho `A1` dẫn tới thiết kế 3 điểm chặn trong `W2`: khóa nguồn được phép dùng trước khi giao AI, bắt buộc gắn tệp/dòng nguồn vào đầu ra, và phân công người khác kiểm chéo trước khi gộp vào `main`; (2) **Chỉ số và mốc quyết định** cho `A2` dẫn tới thiết kế mẫu log 4 cột mới và tách `M1` (chất lượng đầu ra thô ở `W2`) khỏi `M2` (lỗi còn sót sau kiểm chéo ở `W3`).
 
 ## 3. Can thiệp chính
 
-`[chờ Tuấn chốt TO-BE ở mục 4 và dòng A# tương ứng]`. Hướng Huy đề xuất: ở W2, mỗi đầu ra Claude có số liệu hoặc nhận định phải ghi kèm tệp nguồn trước khi commit. Một người khác người soạn sẽ kiểm chéo theo mẫu trước khi nộp, và log AI có thêm cột "lỗi phát hiện / người kiểm / nguồn". Owner của từng bước và điều kiện hoàn thành theo dashboard mục 4.
+Theo TO-BE ở [dashboard mục 4](dashboard-v2.md#4-workflow-trước--sau--owner-tuấn--t1-t2) và hai dòng can thiệp ở Khối A:
+- **Xử lý `A1` (đổi bước kiểm ở `W2`):** Ở `W1`, `TEAM.md` thêm cột **Người kiểm** (khác người soạn). Ở `W2`, Claude phải ghi tệp nguồn cạnh mỗi số và nhận định (thiếu nguồn ghi `Chưa có nguồn`); người soạn mở nguồn tính lại hết rồi mới đẩy lên nhánh riêng; người kiểm chéo rà 100% số kết luận + 5 số/nhận định ngẫu nhiên (hoặc 100% nếu lab trước có `M2 > 0`). Bàn giao có giờ chốt (gửi 20:00, kiểm xong trong 60 phút, gộp 22:30, trễ tối đa 30 phút) và đường lui rõ ràng khi AI thiếu căn cứ hoặc trả sai.
+- **Xử lý `A2` (đổi mẫu log AI ở `W2`):** Bổ sung 4 cột (`nguồn`, `lỗi phát hiện`, `người kiểm`, `số phút kiểm`), ghi ngay khi kiểm xong một mục để đo được `M1` của cả 3 người và `M2` (chuyển từ `Chưa đo` sang có số). Owner, dấu hiệu hoàn thành và lộ trình 30–60–90 ngày theo dashboard mục 3, 4 và 6.
 
 ## 4. Quyết định và căn cứ
 
@@ -44,4 +44,4 @@ Nếu các chỉ số trái chiều, `M2` (lỗi sót lại trong bản nộp) �
 
 ## Sử dụng AI
 
-Huy dùng Claude Code để đọc lại các `AI_SUPPORT_LOG` trong repo lab của nhóm, gợi ý cách đếm, và soạn nháp phần Phạm vi, mốc quyết định và memo. Huy giữ quyết định đổi sang tình huống thật và chọn đơn vị quan sát. Huy đã mở lại từng dòng log để kiểm 4 mục lỗi (Day21, Day23) và 5 mục bị bác ở Day19. `[bổ sung phần dùng AI của Nguyên và Tuấn]`
+Huy dùng Claude Code để đọc lại các `AI_SUPPORT_LOG` trong repo lab của nhóm, gợi ý cách đếm, và soạn nháp phần Phạm vi, mốc quyết định và memo. Huy giữ quyết định đổi sang tình huống thật và chọn đơn vị quan sát. Huy đã mở lại từng dòng log để kiểm 4 mục lỗi (Day21, Day23) và 5 mục bị bác ở Day19. Nguyên dùng trợ lý AI (Antigravity) để đọc đề bài, tổng hợp phần quét 5 vùng, Khối A (`A1`, `A2`) và Khối B (`M1`, `M2`), sau đó tự đối chiếu lại toàn bộ số liệu, đơn vị đo và ngưỡng quyết định với Mục 1, Mục 7 và phần TO-BE của Tuấn.
