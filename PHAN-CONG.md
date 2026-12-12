@@ -4,7 +4,7 @@
 
 ## Tình huống
 
-Trợ lý AI đặt vé Zalo cho Nhà xe Đồng Hành (dự án nhóm từ Lab 21–25): dùng lại workflow và số liệu đã có, nhưng triệu chứng Day26 phải là quan sát thật về việc nhân viên dùng/không dùng trợ lý trong công việc.
+**Đã đổi:** nhóm Dai dùng trợ lý AI **Claude** để làm bài lab K5. Lý do đổi: dự án Trợ lý đặt vé Zalo dùng dữ liệu giả lập, chưa có người dùng thật, trong khi đề yêu cầu một tình huống thật quan sát được. Bằng chứng nằm ngay trong các repo lab của nhóm: `AI_SUPPORT_LOG` của Day19 (lab nhóm) và Day21–24 (lab cá nhân của Huy), lịch sử commit. Huy đã viết xong Phạm vi (mục 1), luật quyết định (mục 7) và nháp memo; Nguyên và Tuấn đọc mục 1 trước khi bắt đầu.
 
 ## Nguyên tắc chia
 

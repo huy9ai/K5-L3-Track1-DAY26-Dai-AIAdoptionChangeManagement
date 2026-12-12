@@ -2,7 +2,7 @@
 
 - **Tên nhóm:** Dai
 - **Nhóm trưởng:** Bùi Gia Huy (GitHub `huy9ai`)
-- **Tình huống làm bài:** Trợ lý AI đặt vé Zalo cho Nhà xe Đồng Hành (tiếp nối dự án nhóm từ Lab 21–25)
+- **Tình huống làm bài:** nhóm Dai dùng trợ lý AI Claude để làm bài lab K5 (tình huống thật, bằng chứng từ log AI trong các repo lab của nhóm)
 - **Repo nộp bài:** https://github.com/huy9ai/K5-L3-Track1-DAY26-Dai-AIAdoptionChangeManagement
 
 ## Thành viên
@@ -21,9 +21,9 @@ Mỗi người tự cập nhật mục của mình sau khi làm: ghi việc th�
 
 ### BuiGiaHuy-2A202603525
 
-- **Công việc đã làm:** [điền sau khi làm]
-- **Minh chứng:** [tệp, mục trong dashboard/memo hoặc commit]
-- **Điều đã học:** [điền sau khi làm]
+- **Công việc đã làm:** Fork và setup repo, chia việc cho 3 người. Đổi tình huống từ dự án giả lập (Trợ lý đặt vé Zalo) sang tình huống thật là cách nhóm dùng Claude khi làm lab, để có bằng chứng quan sát được. Viết phần Phạm vi: công cụ, nhóm người dùng, triệu chứng, đơn vị quan sát, quy tắc đưa vào/loại ra. Đếm 21 mục log Day21–24 và 17 mục Day19. Viết luật Tiếp tục/Sửa/Dừng và memo quyết định.
+- **Minh chứng:** `report/dashboard-v2.md` mục 1 và mục 7; `report/decision-memo.md`; `PHAN-CONG.md`.
+- **Điều đã học:** [Huy tự viết sau buổi]
 
 ### DinhTranNguyen-2A202603517
 
