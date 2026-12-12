@@ -21,9 +21,9 @@ Mỗi người tự cập nhật mục của mình sau khi làm: ghi việc th�
 
 ### BuiGiaHuy-2A202603525
 
-- **Công việc đã làm:** Fork và setup repo, chia việc cho 3 người. Đổi tình huống từ dự án giả lập (Trợ lý đặt vé Zalo) sang tình huống thật là cách nhóm dùng Claude khi làm lab, để có bằng chứng quan sát được. Viết phần Phạm vi: công cụ, nhóm người dùng, triệu chứng, đơn vị quan sát, quy tắc đưa vào/loại ra. Đếm 21 mục log Day21–24 và 17 mục Day19. Viết luật Tiếp tục/Sửa/Dừng và memo quyết định. Rà chéo phần của Tuấn và Nguyên; thống nhất lại định nghĩa `M2` và mốc chia sẻ 90 ngày giữa mục 7, Khối B, lộ trình và memo.
+- **Công việc đã làm:** Fork và setup repo, chia việc cho 3 người. Đổi tình huống từ dự án giả lập (Trợ lý đặt vé Zalo) sang tình huống thật là cách nhóm dùng Claude khi làm lab, để có bằng chứng quan sát được. Viết phần Phạm vi: công cụ, nhóm người dùng, triệu chứng, đơn vị quan sát, quy tắc đưa vào/loại ra. Đếm log Day21–24 và 17 mục Day19; sau phản biện của Tuấn, loại Day21–22 vì dùng công cụ AI khác, còn 12 mục Day23–24. Viết luật Tiếp tục/Sửa/Dừng và memo quyết định. Rà chéo phần của Tuấn và Nguyên; thống nhất lại định nghĩa `M2` và mốc chia sẻ 90 ngày giữa mục 7, Khối B, lộ trình và memo.
 - **Minh chứng:** `report/dashboard-v2.md` mục 1 và mục 7; `report/decision-memo.md`; `PHAN-CONG.md`; commit `b50668e`, `0565a28` và commit hoàn thiện phần nhóm trưởng.
-- **Điều đã học:** Dùng AI nhiều chưa có nghĩa là đã adoption: nhóm dùng Claude ở 21/21 mục việc nhưng không ai chịu trách nhiệm kiểm đầu ra, nên thước đo phải là lỗi bị để sót chứ không phải lượt dùng. Một chỉ số chỉ dùng được khi định nghĩa của nó khớp đúng với bước trong workflow nơi nó được đo. Lần này `M2` từng bị lệch giữa Khối B và TO-BE, và nếu không rà chéo thì người chấm đối chiếu sẽ thấy ngay.
+- **Điều đã học:** Dùng AI nhiều chưa có nghĩa là đã adoption: Claude được dùng ở 12/12 mục việc Day23–24 nhưng không ai chịu trách nhiệm kiểm đầu ra, nên thước đo phải là lỗi bị để sót chứ không phải lượt dùng. Một chỉ số chỉ dùng được khi định nghĩa của nó khớp đúng với bước trong workflow nơi nó được đo. Lần này `M2` từng bị lệch giữa Khối B và TO-BE, và nếu không rà chéo thì người chấm đối chiếu sẽ thấy ngay.
 
 ### DinhTranNguyen-2A202603517
 
