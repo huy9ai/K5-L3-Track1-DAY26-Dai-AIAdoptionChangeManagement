@@ -27,9 +27,9 @@ Mỗi người tự cập nhật mục của mình sau khi làm: ghi việc th�
 
 ### DinhTranNguyen-2A202603517
 
-- **Công việc đã làm:** [điền sau khi làm]
-- **Minh chứng:** [tệp, mục trong dashboard/memo hoặc commit]
-- **Điều đã học:** [điền sau khi làm]
+- **Công việc đã làm:** Quét 5 vùng chẩn đoán (đánh dấu rõ vùng có tín hiệu và vùng chưa đủ dữ liệu); hoàn thiện Khối A với 2 nguyên nhân gốc `A1` (Tin cậy) và `A2` (Đo lường) kèm bằng chứng, hạn chế dữ liệu và 2 framework (Chuỗi kiểm soát tin cậy, Chỉ số và mốc quyết định) cùng tác động thiết kế; hoàn thiện Khối B (`M1` cấp sản phẩm, `M2` cấp workflow) khớp công thức, ngưỡng và hành động ở Mục 7.
+- **Minh chứng:** `report/dashboard-v2.md` mục 2, mục 3 (cột chẩn đoán, bằng chứng, framework của `A1`, `A2`) và mục 5 (`M1`, `M2`).
+- **Điều đã học:** Phân biệt rõ mức độ sử dụng AI với chất lượng đầu ra và hiệu quả kiểm soát của workflow; luôn ghi rõ `Chưa đo` kèm kế hoạch đo và hạn chế dữ liệu thay vì suy đoán.
 
 ### BuiDucTuan-[MSSV]
 
